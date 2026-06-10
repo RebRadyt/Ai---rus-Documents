@@ -1,0 +1,2 @@
+pywin32==305
+python-docx==0.8.11

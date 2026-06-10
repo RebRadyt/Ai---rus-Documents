@@ -1,0 +1,65 @@
+diploma_project/
+├── src/
+│   ├── application/
+│   │   ├── __init__.py
+│   │   ├── gost_service.py +
+│   │   ├── document_service.py +
+│   │   ├── template_service.py +
+│   │   ├── postulate_service.py
+│   │   └── message_handler.py +
+│   ├── domain/
+│   │   ├── __init__.py
+│   │   ├── document.py
+│   │   ├── template.py
+│   │   ├── postulate.py
+│   │   └── message.py
+│   ├── infrastructure/
+│   │   ├── __init__.py
+│   │   ├── document_processor +
+│   │   ├── file_repository.py +
+│   │   ├── document_parser.py 
+│   │   ├── template_manager.py +
+│   │   ├── word_processor.py  +
+│   │   ├── database_manager.py +
+│   │   ├── gost_processor.py +
+│   │   └── message_processor.py
+│   ├── presentation/
+│   │   ├── __init__.py
+│   │   ├── cli_interface.py +
+│   │   ├── api_interface.py
+│   │   └── gui_interface.py +
+│   └── main.py
+├── tests/
+│   ├── __init__.py
+│   ├── test_document_service.py
+│   ├── test_template_service.py
+│   ├── test_postulate_service.py
+│   └── test_message_handler.py
+├── config/
+│   ├── __init__.py
+│   ├── settings.py
+│   └── constants.py
+├── data/
+│   ├── templates/
+│   │   ├── diploma_template.docx
+│   │   ├── postulate_template.docx
+│   │   └── gosta_template.docx
+│   ├── gosts/
+│   │   ├── gost_1.doc
+│   │   ├── gost_2.doc
+│   │   └── gost_3.doc
+│   ├── input/
+│   │   ├── documents/
+│   │   └── postulates/
+│   └── database/
+│       ├── messages.txt
+│       ├── users.txt
+│       └── chats.txt
+├── utils/
+│   ├── __init__.py
+│   ├── document_utils.py
+│   ├── template_utils.py
+│   └── gosta_parser.py
+├── requirements.txt
+├── README.md
+└── pyproject.toml
